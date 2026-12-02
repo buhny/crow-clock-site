@@ -80,6 +80,18 @@ h2 { font-size: 1.25rem; margin: 2rem 0 0.5rem; }
 
 a { color: var(--accent); }
 
+/* Apple asks for clear space around the badge of at least a quarter of its height. */
+.download {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: fit-content;
+  margin: 2rem auto;
+}
+
+.download img { display: block; }
+
 hr {
   margin: 2.5rem 0 0;
   border: 0;
@@ -93,7 +105,7 @@ hr {
   text-decoration: none;
 }
 
-.updated { color: var(--muted); font-size: 0.9rem; }
+.updated, .credit { color: var(--muted); font-size: 0.9rem; }
 
 /* Matches the bottom of the app's Settings. */
 footer {
