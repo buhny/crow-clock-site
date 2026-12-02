@@ -80,6 +80,12 @@ h2 { font-size: 1.25rem; margin: 2rem 0 0.5rem; }
 
 a { color: var(--accent); }
 
+hr {
+  margin: 2.5rem 0 0;
+  border: 0;
+  border-top: 1px solid var(--card-edge);
+}
+
 .back {
   display: inline-block;
   margin-bottom: 1.25rem;
@@ -87,6 +93,14 @@ a { color: var(--accent); }
   text-decoration: none;
 }
 
-.updated, footer { color: var(--muted); font-size: 0.9rem; }
+.updated { color: var(--muted); font-size: 0.9rem; }
 
-footer { margin-top: 3rem; }
+/* Matches the bottom of the app's Settings. */
+footer {
+  margin-top: 3rem;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+footer span { white-space: nowrap; }
